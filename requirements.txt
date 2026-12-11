@@ -1,0 +1,6 @@
+pandas>=2.0
+matplotlib>=3.7
+ipywidgets>=8.0
+# Optional: Ollama runs separately; configure OLLAMA_MODEL in the notebook.
+# Optional MCP server dependency:
+mcp<2
